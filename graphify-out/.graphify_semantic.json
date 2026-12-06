@@ -1,0 +1,656 @@
+{
+  "nodes": [
+    {
+      "id": "demo_coverage_crm_demo",
+      "label": "CRM Demo (/crm)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_erp_demo",
+      "label": "ERP Demo (/erp)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_general_ledger",
+      "label": "Live Double-Entry General Ledger",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_order_to_cash",
+      "label": "Order-to-Cash Chain with VAT",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_procure_to_pay",
+      "label": "Procure-to-Pay Chain with VAT",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_perpetual_stock_ledger",
+      "label": "Perpetual Stock Ledger",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_manufacturing",
+      "label": "Manufacturing (BOM + Routing)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_payroll_run",
+      "label": "Payroll Run",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_guiding_principle",
+      "label": "80/20 Credible-Engineering Principle",
+      "file_type": "rationale",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_mulberry32_seed",
+      "label": "mulberry32 Seeded Data (DummyJSON/randomuser/DiceBear)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_localstorage_persistence",
+      "label": "CRM localStorage Persistence",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_lead_conversion",
+      "label": "Lead One-Click Conversion",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_deal_pipeline",
+      "label": "Deal Pipeline with Weighted Forecast",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "demo_coverage_sla_board",
+      "label": "Cases + SLA Board",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_portfolio_site",
+      "label": "Andrew Langeveldt Portfolio Site",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_supabase_backend",
+      "label": "Supabase Backend",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_owner_rearranging",
+      "label": "Owner-Only Rearranging (portfolio_layout)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_contact_form",
+      "label": "Contact Form (messages table)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_screenshot_galleries",
+      "label": "Project Screenshot Galleries",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_netlify_deploy",
+      "label": "Netlify Deploy (dist + env vars)",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "setup_rls",
+      "label": "Row Level Security",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "index_person_schema",
+      "label": "Schema.org Person JSON-LD",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "index_theme_toggle",
+      "label": "Inline Theme Toggle (localStorage)",
+      "file_type": "code",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "index_app_entry",
+      "label": "SPA Entry (#root + main.tsx)",
+      "file_type": "code",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\index.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_robots_rules",
+      "label": "robots.txt Crawl Rules",
+      "file_type": "document",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\public\\robots.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "public_robots_pay_disallow",
+      "label": "Payment/Return Pages Disallowed",
+      "file_type": "concept",
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\public\\robots.txt",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_general_ledger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_order_to_cash",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_procure_to_pay",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_perpetual_stock_ledger",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_manufacturing",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_payroll_run",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_order_to_cash",
+      "target": "demo_coverage_general_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_procure_to_pay",
+      "target": "demo_coverage_general_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_manufacturing",
+      "target": "demo_coverage_general_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_manufacturing",
+      "target": "demo_coverage_perpetual_stock_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_perpetual_stock_ledger",
+      "target": "demo_coverage_general_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_payroll_run",
+      "target": "demo_coverage_general_ledger",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_crm_demo",
+      "target": "demo_coverage_lead_conversion",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_crm_demo",
+      "target": "demo_coverage_deal_pipeline",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_crm_demo",
+      "target": "demo_coverage_sla_board",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_crm_demo",
+      "target": "demo_coverage_localstorage_persistence",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_crm_demo",
+      "target": "demo_coverage_mulberry32_seed",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_erp_demo",
+      "target": "demo_coverage_mulberry32_seed",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_guiding_principle",
+      "target": "demo_coverage_erp_demo",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "demo_coverage_guiding_principle",
+      "target": "demo_coverage_crm_demo",
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_portfolio_site",
+      "target": "demo_coverage_crm_demo",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_portfolio_site",
+      "target": "demo_coverage_erp_demo",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_owner_rearranging",
+      "target": "setup_supabase_backend",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_contact_form",
+      "target": "setup_supabase_backend",
+      "relation": "shares_data_with",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_owner_rearranging",
+      "target": "setup_screenshot_galleries",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_supabase_backend",
+      "target": "setup_rls",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_netlify_deploy",
+      "target": "setup_portfolio_site",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "setup_netlify_deploy",
+      "target": "setup_supabase_backend",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "index_app_entry",
+      "target": "setup_portfolio_site",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\index.html",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "index_person_schema",
+      "target": "setup_portfolio_site",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\index.html",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "index_theme_toggle",
+      "target": "demo_coverage_localstorage_persistence",
+      "relation": "semantically_similar_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.7,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\index.html",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_robots_rules",
+      "target": "public_robots_pay_disallow",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\public\\robots.txt",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "public_robots_rules",
+      "target": "setup_portfolio_site",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.75,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\public\\robots.txt",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "erp_double_entry_backbone",
+      "label": "ERP Double-Entry Accounting Backbone",
+      "nodes": [
+        "demo_coverage_general_ledger",
+        "demo_coverage_order_to_cash",
+        "demo_coverage_procure_to_pay",
+        "demo_coverage_perpetual_stock_ledger",
+        "demo_coverage_manufacturing",
+        "demo_coverage_payroll_run"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.95,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\DEMO-COVERAGE.md"
+    },
+    {
+      "id": "supabase_backed_features",
+      "label": "Supabase-Backed Portfolio Features",
+      "nodes": [
+        "setup_supabase_backend",
+        "setup_owner_rearranging",
+        "setup_contact_form",
+        "setup_rls"
+      ],
+      "relation": "participate_in",
+      "confidence": "EXTRACTED",
+      "confidence_score": 0.9,
+      "source_file": "E:\\!My Portfolio\\Andrew-Langeveldt-New\\SETUP.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}
